@@ -28,12 +28,12 @@ git push origin v0.1.0
 The workflow will:
 1. Build macOS (arm64/x64), Linux musl (arm64/x64), Windows (x64).
 2. Upload the archives + `.sha256` to a `v0.1.0` release on this repo.
-3. Generate `Formula/tokenrelief.rb` and `bucket/tokenrelief.json` here.
+3. Generate `Formula/prune.rb` and `bucket/prune.json` here.
 
 After it finishes:
 
 ```sh
-brew install sdkfile/tap/tokenrelief
+brew install sdkfile/tap/prune
 # or
 curl -fsSL https://raw.githubusercontent.com/sdkfile/homebrew-tap/main/install.sh | sh
 ```

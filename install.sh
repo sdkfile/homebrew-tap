@@ -1,10 +1,10 @@
 #!/bin/sh
-# TokenRelief installer (macOS + Linux). Windows users: use Scoop (see README).
+# Prune installer (macOS + Linux). Windows users: use Scoop (see README).
 #   curl -fsSL https://raw.githubusercontent.com/sdkfile/homebrew-tap/main/install.sh | sh
 set -eu
 
 REPO="sdkfile/homebrew-tap"
-BIN="tokenrelief"
+BIN="prune"
 
 os="$(uname -s)"
 arch="$(uname -m)"
